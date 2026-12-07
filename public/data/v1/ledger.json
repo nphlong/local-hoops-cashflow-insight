@@ -1,11 +1,11 @@
 {
   "meta": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-07",
     "currency": "VND",
     "openingBalance": 0.0,
-    "closingBalance": 383913712.0,
+    "closingBalance": 441505267.0,
     "accountNo": "7789797968",
-    "transactionCount": 3535
+    "transactionCount": 3690
   },
   "transactions": [
     {
@@ -34024,7 +34024,7 @@
       "date": "2026-11-25",
       "amount": 1453550.0,
       "categoryType": "inflow",
-      "categoryId": "basketball_courts",
+      "categoryId": "fb_income",
       "channel": "bank_transfer",
       "needsReview": false
     },
@@ -35099,6 +35099,26 @@
       "needsReview": false
     },
     {
+      "id": "053cad7863e6f489477f61f3d343cd72966324089a1242a5dd1dfd2c6c31d9b9",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 30000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "1c19c9fe8f72017556c65442ca856b0fe054de9171e23862fae1539ce69cb990",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
       "id": "217d2a80e7e76694b3c5235cdea0cc4ae7be8e5a848530623b3af4cb239650b9",
       "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
       "date": "2026-11-30",
@@ -35113,6 +35133,16 @@
       "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
       "date": "2026-11-30",
       "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "2a735d7f64147dc5ce7332903c874592f46a3e3c2d3a3bae318d4db69a6eb35b",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 30000.0,
       "categoryType": "inflow",
       "categoryId": "fb_income",
       "channel": "kiotviet",
@@ -35149,6 +35179,26 @@
       "needsReview": false
     },
     {
+      "id": "4cb9f3f56b8a22e8c7f3eb1a6f73217a89fbb784310984a35501ab0308c030e4",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "4cbbf021b08925c5d999d2b275a8e93539c3af0c459ecccc8ac9eab64469c56d",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
       "id": "4e816c481a55e35ca4ae1e695a78cb115dc9e4d55908513aafebf47b5a1b42eb",
       "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
       "date": "2026-11-30",
@@ -35159,10 +35209,40 @@
       "needsReview": false
     },
     {
+      "id": "5c1c838d0830eba91cbd0e4eadf2ab209a6244dd33b94d328fb818548cc50f47",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 147000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
       "id": "5fa0cd48af89efdcca7f9bf2c0bbd631356a53bdd6036c388ac23678f9a18d5b",
       "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
       "date": "2026-11-30",
       "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "642f5e9f19bbfe0918f9c6d476a86e81c5237e77bb9cc766616199083d10c5cc",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "68634a570e29e3b0d151844da6b55d765679ae30a86e0b5e76bd35dd30322cc2",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 15000.0,
       "categoryType": "inflow",
       "categoryId": "fb_income",
       "channel": "kiotviet",
@@ -35249,10 +35329,30 @@
       "needsReview": false
     },
     {
+      "id": "85e33c89c58ad5d20c35a5afd548ec93a2a27571bbc450865d1504683e5bd6da",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 40000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
       "id": "87f91b1854f31cda6fda2c3e552f650d1b1dd3d3ec1f10af6816f98dc895ace0",
       "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
       "date": "2026-11-30",
       "amount": 30000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "8a505b889670bb0766c034025801956169eb5c9a28979b142d0911439b46efc6",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 15000.0,
       "categoryType": "inflow",
       "categoryId": "fb_income",
       "channel": "kiotviet",
@@ -35269,6 +35369,16 @@
       "needsReview": false
     },
     {
+      "id": "a062e08e1de4432a9933d75759a90c41827e38e7b73c4d40a9bd1b3e38b5acde",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "zalopay",
+      "needsReview": false
+    },
+    {
       "id": "a4cc538cc5bae2ad7d5446be173412ba9c4d62709abb5fa1f35097ee71f4c3ce",
       "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
       "date": "2026-11-30",
@@ -35276,6 +35386,46 @@
       "categoryType": "inflow",
       "categoryId": "fb_income",
       "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "a73c37d0c631b0712fcb4c9533919b84a269ce2391059994b5deb4314eadb286",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "momo",
+      "needsReview": false
+    },
+    {
+      "id": "a776bd6a663598732cf35e3e91f941282e57ca176c63caf93f4f272366ba3d5b",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "b7c4a54d57a6d46a91b76846dc3ecb1597eb1b54306d27595e41d6e522cf46a5",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 147000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "bc411ce2b2d53b9cd1f3ffa1ff081b1c74a1ed196d37fd026b8b6558775a37ba",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "zalopay",
       "needsReview": false
     },
     {
@@ -35296,6 +35446,16 @@
       "categoryType": "inflow",
       "categoryId": "fb_income",
       "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "ca9950d479c93c8f6f10c56526603e9381f6e5a88c42db4043d3e4339cbff305",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
       "needsReview": false
     },
     {
@@ -35329,10 +35489,50 @@
       "needsReview": false
     },
     {
+      "id": "d5eec8e77ee14aec6b35ae17951901b024038e118c2447135e9b19c967039f8d",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
       "id": "d6e88867093b8b574845d91d50d302aa6c7e5024ea9347a50591e4226604c5c7",
       "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
       "date": "2026-11-30",
       "amount": 45000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "d7ae9d956257fc54229a4afc2fb14836ae8701d5b02ae2e20238c5826d73e84c",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "e9f6d7252ca9b55e51ef4506905aa92bab7bd4cd3cedaef163146357eacef1a4",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "ed12191fef33db98d68dad28785326c99e0be60059e78f271a4e5cc3417b6f97",
+      "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
+      "date": "2026-11-30",
+      "amount": 15000.0,
       "categoryType": "inflow",
       "categoryId": "fb_income",
       "channel": "kiotviet",
@@ -35353,6 +35553,1356 @@
       "sourceId": "5f002042304b59fcab52a9f6d4f1cb74a62c8ed8b1861af33af1ffd5ca99e5fe",
       "date": "2026-11-30",
       "amount": 756000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "18340286fd6bd55287aad412b3c6fb907fd1e7bb3b8cc9dcb64ef413c03c31e1",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-01",
+      "amount": 1520000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "36a89e524673f86fe5bd4b7dff608b4e153e7d4a6fd58611351e8f1953ac024f",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-01",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "3c82525cd00eb2fbbb2794123a04dd4520eae5fd9e1a590743885d3c0732aeb4",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-01",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "7a08e7cbe1797a737b2106929ddbfbff2c9198b3d1e46476498f333ec0f8697a",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-01",
+      "amount": 13753000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "aaec74e33a34b0fa6cde2500f02cdd2be3f326ea925f33456b9bef2d4368c8bf",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-01",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "bd5e358b56f39120ec76314de70aad43264dcaa73553f5633a0d304df11e51de",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-01",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "c8ff29f716e89cee60a29dfea7c9a963a18ea17a724c1b96649b7c5dfad8aec5",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-01",
+      "amount": 50000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "001bbbcff357d7367ff5b099a5464734fde38a14c50bf737a4598a271cadf544",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 20000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "0f6bde7a69f3ebd22fa638bd915921a9795b6b5f510b7780a4aa71e8920d6467",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "1e24806a039b2cbd1349a3631199081f3e487ab044765affa28b03a9882886d5",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "26b68f5c0494ac9cb21399cf93ee740f76b333e364124e33c7e6277b7affbe1c",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "2c737b4201436bedc8e034289ac5f1a52a9d69fee73f7002db239bcd7aa6aa4d",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "3952e5ba3362e848e7de48d32809fba636c43a8c56f1d0c0fac7bc0901f5b191",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "3b5dc0ca7255a9d87b945ad6bae5775a7872d2c4be5b97fa95aa0066b9ebec23",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 30000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "4ced95f0159c8861e5a008c2278905921ba6362d0aa79d25386513ad423139a4",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "50f322ea903c829f923d4dac142d06488957a5aadbc81d58d78d8bf3b43bdd27",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "5bfc19cecac170206498124075a3b98f5b3ef653ea0ac0103fed0ea848dd2288",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 55000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "62467f0ce5941ae1cb3b165da74152c62d0480cae1314da4e3926a735fe00a88",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "65d5fc36a12368c88b324201f3512aec9fab75e5743318fc9de145aec808cbd6",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "7c2c459ed41e09ecae0d3627b12c8376cbd14835f921ea0d47912cc6725866c5",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "91ec66358fb82ab911e47e9beeb83b8d4b8d3d5a807b4a90cbf7715f906ecdcb",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 20000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "98a9ff304b72493b352aab069a0b121dc11f1f79598064cff75591ba3edd27e0",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "ab39ddca48ad90b78c693d1f590ae15df131fd3b01358296547af8e9149e2959",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 30000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "c83aa33960380947f367385228939a9bc83cd10d8887d412cb65ccf49cb61782",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "d3e99ec2f4675b4e044136ad0fdba29946c4da0abc6ea25c0ce1b596b43feca0",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "d45ba76a45c9f3a12286ad9d0e38119215db1c9055db31e53a795e4ec48247d7",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 55000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "edd2f2a504b16e123669740cbb71c88bb2a5ced582dc6659e99cd9aeaa226cf9",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "f112a3331c5f5331e88feec8ecc0630d175342f829db15a8e27fef89f10c3391",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "f890a86094ad35c9585429232f54b5facfc58137cfc0b069c26f6f9394ca5510",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-02",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "0bb1367bde0046b165b815002ef0327a325b4881d0278537bab13408a2644501",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "423d34ee5fc128f9a6e75b42f488f6768abb010ce32d540e204094bf73dbbc8e",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 7484000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "51c8593dde3ce1058cce6eeee05f86d7f5dd5c831501e0cf620084e4d7556c8c",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 196000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "5256f09451fddc94217edd677fb08119c5c07932014ab9162079282ceac46b2d",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "momo",
+      "needsReview": false
+    },
+    {
+      "id": "68fc3041c09b87cccb2ec949d6896693ae1c14781ae24a352411a3b617559d92",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "6cb7eacf297e408b86c3f8b1db182dfbf11b10acdc10a7ed4d586b5c58dd7eba",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "6fe26f9c5f75b115df0ed462b9e1331fe33746f533040bd11b6e9cbdc2278079",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "7d2a155b5dd0342cabea2e36812669fe415a88b3529034471f36da3d28311458",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "846f493c5922868f0509fcf29dfbbde1aaf8464214ea303497de0b4e76005a86",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 98000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "857070b5c91b27804ec38a7fde56570bd62446b3df39413c1f55d100bbb52a80",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "8fb1ccb68beb4a99cd6572fa4a41bf3f49daaf7821926fa01b7e08ec30ee5774",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "907c6625c9090e390a82ddab3e78519818a90325a336f44c2b79f900721afc07",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 245000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "974cb512d6342f683888a8cb2dc685c1d21deadb67771e94cce8af337f8cabca",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 20000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "9cb91712e1901c67cf575ca7b4976cc92977e8f767a6cc033f229f6c9ad548df",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "a91449c24a3413b8ff7b5454cbea436049914ef8110cfe47f7c02c24ac985afc",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "b1ea05e049607d5ebe59b69de5816a7275bf404a30c996447a5872365a7a6462",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "b3f4118e64c4f8d85a20711df5cb452754c300bfa95d4dbbb603a39ca5b81896",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 378000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "b572e201569f0740b72dcb5b9be4cd0b79a73d5be251b1def1f6d2bad1ab4289",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 20000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "bdbf83db7008a618e6779ad1c258246336394b0c96d3949da4239fd16be783c9",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "cf352ec668aaf58a362b9d22aa4812fb1bd6af0633729ea4b586c46c45375de0",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "d1d45da38504b824dfbb1f5f597007415e8f90207927e542deadcbedd933d63f",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 405000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "d7866450c32022d4eec25d11f81f739390a8991ff4c192aef47a90ec64e098e0",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 20000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "dd1bdcb180e63a1fdd2d4f6532744297b12331ae29350b3f7c46f8025a719b3f",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 245000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "momo",
+      "needsReview": false
+    },
+    {
+      "id": "dfe272508ff12d7ac4783297ca304bcdc1036b4ec1f99681bd1633f66c020309",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "f91c304dea1279e8238461b037065b3aa493d67914d5ef7a9661e34a764b5a39",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-03",
+      "amount": 40000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "0fde406b7ece4d96cc7722d6c022f5322d3b9787fe9128a1e758b0dc4b0aa7b8",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 650000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "164f01b7ba6506c8f252f0bdcf31f3c760c600a841d44760d520a93aa6478ff4",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "16f2bb94941509b579a8de9019b0b280b270b0b71bec24664749a301f3367771",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 5508000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "1d8bf4098233d5de7233e8c48f908c528f9546cb71673cbbdf8e32c139509433",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "2854ef7de72ee100604197b884809f16170e2355086a7b95952c01d300a85b89",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "2e959d5565c73cc547e90c62a4ec80f6877fea3d5a4d193897fe79d239deb032",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "357a8be32a606b25d50cfb28326777797b58c165ee491206114dbdcf009e8eef",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 3856000.0,
+      "categoryType": "outflow",
+      "categoryId": "inventory",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "3a6fb84008b1ef80ae6ba9dbce72d186b842ba9819bcb518c2b1357fb39a3d99",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 1318500.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "4ad951c59a291287feab78e58a6c7c9b7ddb336e6e016d8ae16130b0ac63e42f",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "505a33444b2c70cfa5b2e69c8cf90075792bb2fddcf7ec85360324ddccc2fd70",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 30000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "7b29c20787195ad72f6c8fddb6ae13b7e712dc83d2bedd1652014348af28c373",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 75000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "7bb7259d3572bc08cafed09fa64c7b919b154370a6228545f99a10b14fef29da",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "822ab3e8c100fd18da476a22743e4ff3bf69e8cc9cd10116e9890ee965d79c28",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "97c11064a08676569d0d1a83d60d6682785449594a4f6de75e03ca8855e401ac",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "ad3a038baa604347d8a50fe11e21d2e51373fa1f6403e91b9f53adef44ce728f",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "b5025acd2188a5242329b4a1d0bd675375641a0859d99beaf8e38bdff8b4cbe2",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "d3433013242876d5ef86d37e8fd43eb8c89dc4618ec736354a3df929a5fcaf63",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "e5fb7eb3c29e7b94e3a6b5aad29968febad91ea46f01162a3999947bac4cd00b",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 4000000.0,
+      "categoryType": "outflow",
+      "categoryId": "expense_misc",
+      "channel": "bank_transfer",
+      "needsReview": true
+    },
+    {
+      "id": "ee90056b2252c2ffa21e4f4a1b2d073f7f356bc6d289639a6f6690132bcc58e9",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-04",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "0318e822bb2094429a598675b3de7857786267692a60770bb2574e8fcc5df5b9",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 99000.0,
+      "categoryType": "inflow",
+      "categoryId": "other_income",
+      "channel": "zalopay",
+      "needsReview": true
+    },
+    {
+      "id": "03210b5e828c647a4e9eea3181e08152992e11c396d5c0661608c15fea8fe4ee",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 98000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "03df19b01b4aafcc2ffced4c12ba1e098988901d1d8c7ab3cb0742b9fed313b4",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "04a54ca7d704dca9cf81372a69da95a3957513fb3891519ef7888df38aa98325",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "05dfa051622e94755f0d82398609ca04c4bc6050affeb64f939b524544dcad26",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "0d820afb42d9bf8e0c46c796ea3112e2338c5636102d2ae47fbfbdad4c7598eb",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 4617000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "114f3199cbb50abf661de3eddaaf206caf477fb419ecdad95c9afd4611f8f857",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "1846f5f2f173ba1fb5108b69ec8eec4f31785512d01645e5592e92642a36432e",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 1000000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "20b20e5dccd0faf9f3c988728550397911fb389c8e8acdc533a5e648e9d6f4aa",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "2f0a5d919e4eac22012e3dcaa2fab83084bd87d8f4fc856d4969a6681e50dc63",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "2f7843a0e7132e78cbccfae4b0ee9447faeeee2f6b4ea8ccc9d10b8070d557a5",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "35fab8a1eb8d5492829487cc0f1f13f653abce512e28e0aeb4b51ff044b3b856",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "3b7e81677611bf6f45d4a0857b23672258e9117d21c92a6a3dc0dc47a8c74b92",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "3d15f44388972797e8f9f96f474cb0e3b573889226a89c381a7bfd109ca57c00",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "3f8bf944df7623c2798f35e687631f43112117c876d223785b33e65202256288",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "4397b03fdec61006cb967839adf32b50a633982fb31311c6603f84adeb839f24",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 20000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "451c9384bad7f364b2d69f77fbb08d015f5c42298dee374db7bd566cf3fe6a4e",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 59000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "454405bccf9dac2723310c1fa87fde9fe358c7c70a0133d22374b871c3993d9f",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "momo",
+      "needsReview": false
+    },
+    {
+      "id": "4a61cd45eb93c80e358a24c139b2c99b8e7d35f0f97ab33a290b258a93d41c3d",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 9903750.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "momo",
+      "needsReview": false
+    },
+    {
+      "id": "51b89f0a69486d9429501b9ee5fa9be471e39509fe301c81412909b609565abf",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 650000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "5767bc37d21a339024ba9163ea1f62bd7bafff55f98d23121dbc38a5f66146b8",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "63f9e16ce723b225511aadb8a560453a0e2e00b891095afa2891039c1bdcc1a3",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 50000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "6b25986d633498725f4b2ca02248964a093c07bdb90b5b079f1d4ead6d7a0081",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "6cff4483a49c84bddfdc15f785c29c7690b0cfb9da34cca90e10d536a5a12dad",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "7488d5ddd1aab350d68c8cff13512c01dc3468fbf83ca75ea29e5825ce4c1761",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "75e61d1d7f5616090789e8f0736516ecec53939212318cf4a912587bce8440a0",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "779db216ed1a995f3c1d2b87271e9b63863da86f3680ed6619ca5c1869d9a7d0",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "788ea044a6d507d0093438822b267bff01313ec9e75fb93833a05f1fcb0768c2",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 500000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "81527f713865509bb9e35e7c1346e3aa38e1371408698fc550ece6d913f5132f",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 89000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "851ea6ebad70906d7407627dee33302caca79c37c50189562496019ea90384be",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 196000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "85fc77749a22e184decf9f69259971db8df407242f938f90fefefec67a3ac179",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 10005.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "96f41f0a2ccf94a1a964ec0d5ee260d9ed796a01101fd868e5c7b6568072a99b",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 49000.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "b3424f215ea149c95a89db8d18375eafb756b7f792f4eac9c074a9afcc2bf516",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "b4e43cc77ea74ced1825e4c5831bb21b2005be14a12bef87b0889c0be344dbe7",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 40000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "bc719a06c0d9aa2e909141efc0b98fc3c192c99f832726059d4fb684b78893fd",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "bc742b068f39dcff99f371b757a648a583899cdc86bdaed508aec6972e8a5bff",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "be23c47b680bd8b4d7b3962de9c8c1d708b3ca6c38b59db4075d37112a3fe4ad",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "c6bbbcdc66fbb69c887af2549e39a394b23364abf3fb596a4937b47059997a78",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "cb495e99dee4484aee9ef9dc3b64d47f998e21212f52cca7bf2d1bfb0ba450c8",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "ce8055cf71a5c58bb4260aa2479fd4b51020699d9501577f3e9e4aaa0fa18b34",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "d16c8cfb84ca81218939ce72d85c2098870fdcb8554df442994503b3b752e6db",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 2252500.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "d6e2983058955af4e82c03dbf4484b148741d015380f645d92d5ef95e20349c6",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "e019f697101f2ee8eb916453172625a2d3773f880bdb5a832d29691b264c42a1",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 40000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "e625700311fce2e02a6fbe9e344fb257f790ee62270577c266d10af4dd344523",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "ea570a4972630d55d1ab079c5c466f39b1871cde0adc37253ec0936819355231",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 21000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "f77601d370055721400438059ac6644b7def4efe2f9aad7840b2a6225ff3c99e",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 9136800.0,
+      "categoryType": "inflow",
+      "categoryId": "basketball_courts",
+      "channel": "bank_transfer",
+      "needsReview": false
+    },
+    {
+      "id": "fcfa6565dd1ba6b57bb57d443ba10679bfeed413d3b9009900de18c3a02650a7",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-05",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "1706eb5d1c0993d74c9989e0eb2a970e9001c3e51fa361c6abb8ee3c0b74716e",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 30000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "1e632a9e72610470a63f3f5ae42f873583c1eb5211eb7d152e29894ba2214f6a",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 90000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "1e8c97a6ea0b111b7cf4304376cdabfe3ccc93aa0a843e23920cf15eb3588a3a",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 650000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "328e3b27d8c623c325ffdc7f51bf0db597097121a0e521bfd9995f0ebf74d579",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "50a13d1d9ffb31bb7854705d5c565a72c4271b3373c44acacf63730931c40762",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "555fbfbc3fdd5763df0577702311ced2886e4246a9e6ba8bafb4cb1f3eaf99aa",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 17000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "563dc813fa4dd9cc27fde3c9b76be6de79bf82148c074cce4f213a0e67d52f55",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 1000000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "7ded8f563fef3714e18a7c9924776b9b9aa95709055c4eef018b5b0995eaad81",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 30000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "91e57c72bd2ef5411675423a4deb19e2f82a203bd9067a37a3ec74d84f4e2f17",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 30000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "9a5927a75233cf56e3a530b505415c991cd2cc3700c9c6dc47baf525fa490e9d",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 10000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "b054886a3f8b1ea18b78c3c8a63d4cece2cf9952405529a16aa30b32b87183ef",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "b78fb9cbbc4b89b66297f23174d4f997ca670e07f9d542a29db4ede8f34a6f76",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 25000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "c04bccdaa52d64e9dabece5a6e64a1e94c8ced7f7cc607f0747fa60adf696b98",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 15000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "db5ce5bcb33e69bbb2116d9f14455f77f1d00b7cbe23c8886495415f4c9f5421",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 20000.0,
+      "categoryType": "inflow",
+      "categoryId": "fb_income",
+      "channel": "kiotviet",
+      "needsReview": false
+    },
+    {
+      "id": "e165ec3d8b5d25cdc9de7cba9e8d7d15dd77dd1b1ab612dc39f489817117eff5",
+      "sourceId": "0a352ac9ce4307686df5dcca3a15b35cad7b95ff05c86756050192def50f26d8",
+      "date": "2026-12-07",
+      "amount": 10000.0,
       "categoryType": "inflow",
       "categoryId": "fb_income",
       "channel": "kiotviet",

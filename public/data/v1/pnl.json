@@ -1,44 +1,38 @@
 {
   "meta": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-07",
     "currency": "VND",
     "openingBalance": 0.0,
-    "closingBalance": 383913712.0,
+    "closingBalance": 441505267.0,
     "accountNo": "7789797968",
-    "transactionCount": 3535
+    "transactionCount": 3690
   },
   "grains": {
     "week": {
       "kpis": {
-        "totalInflow": 12667050.0,
-        "totalOutflow": 0,
-        "netCashflow": 12667050.0,
-        "bookingCount": 41,
-        "revenuePerBooking": 130574.39024390244,
-        "courtHireShare": 0.42263589391373685,
-        "fbShare": 0.5759825689485712,
-        "reviewCount": 1
+        "totalInflow": 64638555.0,
+        "totalOutflow": 7856000.0,
+        "netCashflow": 56782555.0,
+        "bookingCount": 28,
+        "revenuePerBooking": 2048251.7857142857,
+        "courtHireShare": 0.8872576127359283,
+        "fbShare": 0.1112107936199997,
+        "reviewCount": 2
       },
       "window": {
         "grain": "week",
         "current": {
+          "start": "2026-12-01",
+          "end": "2026-12-07"
+        },
+        "prior": {
           "start": "2026-11-24",
           "end": "2026-11-30"
         },
-        "prior": {
-          "start": "2026-11-17",
-          "end": "2026-11-23"
-        },
-        "currentLabel": "This week (Nov 24 – Nov 30, 2026)",
-        "priorLabel": "Last week (Nov 17 – Nov 23, 2026)"
+        "currentLabel": "This week (Dec 1 – Dec 7, 2026)",
+        "priorLabel": "Last week (Nov 24 – Nov 30, 2026)"
       },
       "lastTwelveMonths": [
-        {
-          "key": "2025-12",
-          "label": "Dec 25",
-          "inflow": 0.0,
-          "outflow": 0.0
-        },
         {
           "key": "2026-01",
           "label": "Jan 26",
@@ -102,18 +96,17 @@
         {
           "key": "2026-11",
           "label": "Nov 26",
-          "inflow": 149500688.0,
+          "inflow": 150309688.0,
           "outflow": 109232250.0
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 26",
+          "inflow": 64638555.0,
+          "outflow": 7856000.0
         }
       ],
       "cashOnHand": [
-        {
-          "key": "2025-12",
-          "label": "Dec 25",
-          "inflow": 0.0,
-          "outflow": 0.0,
-          "cashOnHand": 0.0
-        },
         {
           "key": "2026-01",
           "label": "Jan 26",
@@ -187,43 +180,44 @@
         {
           "key": "2026-11",
           "label": "Nov 26",
-          "inflow": 149500688.0,
+          "inflow": 150309688.0,
           "outflow": 109232250.0,
-          "cashOnHand": 383913712.0
+          "cashOnHand": 384722712.0
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 26",
+          "inflow": 64638555.0,
+          "outflow": 7856000.0,
+          "cashOnHand": 441505267.0
         }
       ]
     },
     "month": {
       "kpis": {
-        "totalInflow": 149500688.0,
-        "totalOutflow": 109232250.0,
-        "netCashflow": 40268438.0,
-        "bookingCount": 129,
-        "revenuePerBooking": 946475.5813953489,
-        "courtHireShare": 0.8166875459462768,
-        "fbShare": 0.1815510039659483,
-        "reviewCount": 16
+        "totalInflow": 64638555.0,
+        "totalOutflow": 7856000.0,
+        "netCashflow": 56782555.0,
+        "bookingCount": 28,
+        "revenuePerBooking": 2048251.7857142857,
+        "courtHireShare": 0.8872576127359283,
+        "fbShare": 0.1112107936199997,
+        "reviewCount": 2
       },
       "window": {
         "grain": "month",
         "current": {
-          "start": "2026-11-01",
-          "end": "2026-11-30"
+          "start": "2026-12-01",
+          "end": "2026-12-07"
         },
         "prior": {
-          "start": "2026-10-01",
-          "end": "2026-10-30"
+          "start": "2026-11-01",
+          "end": "2026-11-07"
         },
-        "currentLabel": "This month (Nov 1 – Nov 30, 2026)",
-        "priorLabel": "Last month (Oct 1 – Oct 30, 2026)"
+        "currentLabel": "This month (Dec 1 – Dec 7, 2026)",
+        "priorLabel": "Last month (Nov 1 – Nov 7, 2026)"
       },
       "lastTwelveMonths": [
-        {
-          "key": "2025-12",
-          "label": "Dec 25",
-          "inflow": 0.0,
-          "outflow": 0.0
-        },
         {
           "key": "2026-01",
           "label": "Jan 26",
@@ -287,18 +281,17 @@
         {
           "key": "2026-11",
           "label": "Nov 26",
-          "inflow": 149500688.0,
+          "inflow": 150309688.0,
           "outflow": 109232250.0
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 26",
+          "inflow": 64638555.0,
+          "outflow": 7856000.0
         }
       ],
       "cashOnHand": [
-        {
-          "key": "2025-12",
-          "label": "Dec 25",
-          "inflow": 0.0,
-          "outflow": 0.0,
-          "cashOnHand": 0.0
-        },
         {
           "key": "2026-01",
           "label": "Jan 26",
@@ -372,43 +365,44 @@
         {
           "key": "2026-11",
           "label": "Nov 26",
-          "inflow": 149500688.0,
+          "inflow": 150309688.0,
           "outflow": 109232250.0,
-          "cashOnHand": 383913712.0
+          "cashOnHand": 384722712.0
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 26",
+          "inflow": 64638555.0,
+          "outflow": 7856000.0,
+          "cashOnHand": 441505267.0
         }
       ]
     },
     "year": {
       "kpis": {
-        "totalInflow": 1527113710.0,
-        "totalOutflow": 1143199998.0,
-        "netCashflow": 383913712.0,
-        "bookingCount": 786,
-        "revenuePerBooking": 613683.7150127226,
-        "courtHireShare": 0.31586082741670884,
-        "fbShare": 0.07263866421577736,
-        "reviewCount": 113
+        "totalInflow": 1592561265.0,
+        "totalOutflow": 1151055998.0,
+        "netCashflow": 441505267.0,
+        "bookingCount": 820,
+        "revenuePerBooking": 657063.2926829269,
+        "courtHireShare": 0.3383178480107012,
+        "fbShare": 0.0752495728947671,
+        "reviewCount": 115
       },
       "window": {
         "grain": "year",
         "current": {
           "start": "2026-01-01",
-          "end": "2026-11-30"
+          "end": "2026-12-07"
         },
         "prior": {
           "start": "2025-01-01",
-          "end": "2025-11-30"
+          "end": "2025-12-07"
         },
-        "currentLabel": "This year (Jan 1 – Nov 30, 2026)",
-        "priorLabel": "Last year (Jan 1 – Nov 30, 2025)"
+        "currentLabel": "This year (Jan 1 – Dec 7, 2026)",
+        "priorLabel": "Last year (Jan 1 – Dec 7, 2025)"
       },
       "lastTwelveMonths": [
-        {
-          "key": "2025-12",
-          "label": "Dec 25",
-          "inflow": 0.0,
-          "outflow": 0.0
-        },
         {
           "key": "2026-01",
           "label": "Jan 26",
@@ -472,18 +466,17 @@
         {
           "key": "2026-11",
           "label": "Nov 26",
-          "inflow": 149500688.0,
+          "inflow": 150309688.0,
           "outflow": 109232250.0
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 26",
+          "inflow": 64638555.0,
+          "outflow": 7856000.0
         }
       ],
       "cashOnHand": [
-        {
-          "key": "2025-12",
-          "label": "Dec 25",
-          "inflow": 0.0,
-          "outflow": 0.0,
-          "cashOnHand": 0.0
-        },
         {
           "key": "2026-01",
           "label": "Jan 26",
@@ -557,9 +550,16 @@
         {
           "key": "2026-11",
           "label": "Nov 26",
-          "inflow": 149500688.0,
+          "inflow": 150309688.0,
           "outflow": 109232250.0,
-          "cashOnHand": 383913712.0
+          "cashOnHand": 384722712.0
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 26",
+          "inflow": 64638555.0,
+          "outflow": 7856000.0,
+          "cashOnHand": 441505267.0
         }
       ]
     }

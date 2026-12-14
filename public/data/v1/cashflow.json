@@ -1,94 +1,112 @@
 {
   "meta": {
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-14",
     "currency": "VND",
     "openingBalance": 0.0,
-    "closingBalance": 441505267.0,
+    "closingBalance": 364035252.0,
     "accountNo": "7789797968",
-    "transactionCount": 3690
+    "transactionCount": 3838
   },
   "grains": {
     "week": {
       "window": {
         "grain": "week",
         "current": {
+          "start": "2026-12-08",
+          "end": "2026-12-14"
+        },
+        "prior": {
           "start": "2026-12-01",
           "end": "2026-12-07"
         },
-        "prior": {
-          "start": "2026-11-24",
-          "end": "2026-11-30"
-        },
-        "currentLabel": "This week (Dec 1 – Dec 7, 2026)",
-        "priorLabel": "Last week (Nov 24 – Nov 30, 2026)"
+        "currentLabel": "This week (Dec 8 – Dec 14, 2026)",
+        "priorLabel": "Last week (Dec 1 – Dec 7, 2026)"
       },
       "current": {
-        "totalInflow": 64638555.0,
-        "totalOutflow": 7856000.0,
-        "netCashflow": 56782555.0,
-        "bookingCount": 28,
-        "revenuePerBooking": 2048251.7857142857,
-        "courtHireShare": 0.8872576127359283,
-        "fbShare": 0.1112107936199997,
-        "reviewCount": 2
+        "totalInflow": 23587705.0,
+        "totalOutflow": 99552720.0,
+        "netCashflow": -75965015.0,
+        "bookingCount": 31,
+        "revenuePerBooking": 661296.7741935484,
+        "courtHireShare": 0.8691053241508658,
+        "fbShare": 0.1308946758491341,
+        "reviewCount": 7
       },
       "prior": {
-        "totalInflow": 13476050.0,
-        "totalOutflow": 0,
-        "netCashflow": 13476050.0,
-        "bookingCount": 47,
-        "revenuePerBooking": 94446.8085106383,
-        "courtHireShare": 0.32939919338381796,
-        "fbShare": 0.6693022065070996,
-        "reviewCount": 1
+        "totalInflow": 65293555.0,
+        "totalOutflow": 10016000.0,
+        "netCashflow": 55277555.0,
+        "bookingCount": 34,
+        "revenuePerBooking": 1701207.3529411764,
+        "courtHireShare": 0.8858615524916663,
+        "fbShare": 0.1126222182265922,
+        "reviewCount": 3
       },
       "incomeRows": [
         {
           "id": "basketball_courts",
           "name": "Basketball Courts Income (Net)",
-          "tracked": 57351050.0,
-          "budget": 4439000.0,
-          "pct": 12.919813020950665,
-          "remaining": 0,
-          "excess": 52912050.0
+          "tracked": 20500200.0,
+          "budget": 57841050.0,
+          "pct": 0.3544230265529412,
+          "remaining": 37340850.0,
+          "excess": 0
         },
         {
           "id": "fb_income",
           "name": "F&B Income (Net)",
-          "tracked": 7188505.0,
-          "budget": 9019550.0,
-          "pct": 0.7969915350544096,
-          "remaining": 1831045.0,
+          "tracked": 3087505.0,
+          "budget": 7353505.0,
+          "pct": 0.4198684844846097,
+          "remaining": 4266000.0,
           "excess": 0
         },
         {
           "id": "other_income",
           "name": "Other Income",
-          "tracked": 99000.0,
-          "budget": 17500.0,
-          "pct": 5.6571428571428575,
-          "remaining": 0,
-          "excess": 81500.0
+          "tracked": 0,
+          "budget": 99000.0,
+          "pct": 0.0,
+          "remaining": 99000.0,
+          "excess": 0
         }
       ],
       "expenseRows": [
         {
-          "id": "expense_misc",
-          "name": "Misc",
-          "tracked": 4000000.0,
+          "id": "renting",
+          "name": "Renting",
+          "tracked": 84150000.0,
           "budget": 0,
           "pct": 1,
           "remaining": 0,
-          "excess": 4000000.0
+          "excess": 84150000.0
+        },
+        {
+          "id": "employees",
+          "name": "Employees",
+          "tracked": 11660833.0,
+          "budget": 0,
+          "pct": 1,
+          "remaining": 0,
+          "excess": 11660833.0
+        },
+        {
+          "id": "expense_misc",
+          "name": "Misc",
+          "tracked": 3741887.0,
+          "budget": 6160000.0,
+          "pct": 0.6074491883116883,
+          "remaining": 2418113.0,
+          "excess": 0
         },
         {
           "id": "inventory",
           "name": "Inventory",
-          "tracked": 3856000.0,
-          "budget": 0,
-          "pct": 1,
-          "remaining": 0,
-          "excess": 3856000.0
+          "tracked": 0,
+          "budget": 3856000.0,
+          "pct": 0.0,
+          "remaining": 3856000.0,
+          "excess": 0
         }
       ],
       "ytdMonthly": [
@@ -161,8 +179,8 @@
         {
           "key": "2026-12",
           "label": "Dec 26",
-          "inflow": 64638555.0,
-          "outflow": 7856000.0
+          "inflow": 88881260.0,
+          "outflow": 109568720.0
         }
       ]
     },
@@ -171,73 +189,91 @@
         "grain": "month",
         "current": {
           "start": "2026-12-01",
-          "end": "2026-12-07"
+          "end": "2026-12-14"
         },
         "prior": {
           "start": "2026-11-01",
-          "end": "2026-11-07"
+          "end": "2026-11-14"
         },
-        "currentLabel": "This month (Dec 1 – Dec 7, 2026)",
-        "priorLabel": "Last month (Nov 1 – Nov 7, 2026)"
+        "currentLabel": "This month (Dec 1 – Dec 14, 2026)",
+        "priorLabel": "Last month (Nov 1 – Nov 14, 2026)"
       },
       "current": {
-        "totalInflow": 64638555.0,
-        "totalOutflow": 7856000.0,
-        "netCashflow": 56782555.0,
-        "bookingCount": 28,
-        "revenuePerBooking": 2048251.7857142857,
-        "courtHireShare": 0.8872576127359283,
-        "fbShare": 0.1112107936199997,
-        "reviewCount": 2
+        "totalInflow": 88881260.0,
+        "totalOutflow": 109568720.0,
+        "netCashflow": -20687460.0,
+        "bookingCount": 65,
+        "revenuePerBooking": 1205250.0,
+        "courtHireShare": 0.8814147099174787,
+        "fbShare": 0.11747144448672307,
+        "reviewCount": 10
       },
       "prior": {
-        "totalInflow": 70840900.0,
-        "totalOutflow": 99376250.0,
-        "netCashflow": -28535350.0,
-        "bookingCount": 28,
-        "revenuePerBooking": 2299657.1428571427,
-        "courtHireShare": 0.9089438445869548,
-        "fbShare": 0.09062561316979316,
-        "reviewCount": 7
+        "totalInflow": 98141900.0,
+        "totalOutflow": 106887250.0,
+        "netCashflow": -8745350.0,
+        "bookingCount": 55,
+        "revenuePerBooking": 1542416.3636363635,
+        "courtHireShare": 0.8643902349557121,
+        "fbShare": 0.1349423640667238,
+        "reviewCount": 10
       },
       "incomeRows": [
         {
           "id": "basketball_courts",
           "name": "Basketball Courts Income (Net)",
-          "tracked": 57351050.0,
-          "budget": 64390400.0,
-          "pct": 0.8906770263890269,
-          "remaining": 7039350.0,
+          "tracked": 78341250.0,
+          "budget": 84832900.0,
+          "pct": 0.9234772122608091,
+          "remaining": 6491650.0,
           "excess": 0
         },
         {
           "id": "fb_income",
           "name": "F&B Income (Net)",
-          "tracked": 7188505.0,
-          "budget": 6420000.0,
-          "pct": 1.119704828660436,
-          "remaining": 0,
-          "excess": 768505.0
+          "tracked": 10441010.0,
+          "budget": 13243500.0,
+          "pct": 0.7883875108543814,
+          "remaining": 2802490.0,
+          "excess": 0
         },
         {
           "id": "other_income",
           "name": "Other Income",
           "tracked": 99000.0,
-          "budget": 30500.0,
-          "pct": 3.2459016393442623,
+          "budget": 65500.0,
+          "pct": 1.5114503816793894,
           "remaining": 0,
-          "excess": 68500.0
+          "excess": 33500.0
         }
       ],
       "expenseRows": [
         {
+          "id": "renting",
+          "name": "Renting",
+          "tracked": 84150000.0,
+          "budget": 84150000.0,
+          "pct": 1.0,
+          "remaining": 0.0,
+          "excess": 0.0
+        },
+        {
+          "id": "employees",
+          "name": "Employees",
+          "tracked": 11660833.0,
+          "budget": 5803250.0,
+          "pct": 2.009362512385301,
+          "remaining": 0,
+          "excess": 5857583.0
+        },
+        {
           "id": "expense_misc",
           "name": "Misc",
-          "tracked": 4000000.0,
-          "budget": 2849000.0,
-          "pct": 1.404001404001404,
+          "tracked": 9901887.0,
+          "budget": 7998000.0,
+          "pct": 1.2380453863465866,
           "remaining": 0,
-          "excess": 1151000.0
+          "excess": 1903887.0
         },
         {
           "id": "inventory",
@@ -247,24 +283,6 @@
           "pct": 0.4315129811996419,
           "remaining": 5080000.0,
           "excess": 0
-        },
-        {
-          "id": "employees",
-          "name": "Employees",
-          "tracked": 0,
-          "budget": 3441250.0,
-          "pct": 0.0,
-          "remaining": 3441250.0,
-          "excess": 0
-        },
-        {
-          "id": "renting",
-          "name": "Renting",
-          "tracked": 0,
-          "budget": 84150000.0,
-          "pct": 0.0,
-          "remaining": 84150000.0,
-          "excess": 0
         }
       ],
       "ytdMonthly": [
@@ -337,8 +355,8 @@
         {
           "key": "2026-12",
           "label": "Dec 26",
-          "inflow": 64638555.0,
-          "outflow": 7856000.0
+          "inflow": 88881260.0,
+          "outflow": 109568720.0
         }
       ]
     },
@@ -347,24 +365,24 @@
         "grain": "year",
         "current": {
           "start": "2026-01-01",
-          "end": "2026-12-07"
+          "end": "2026-12-14"
         },
         "prior": {
           "start": "2025-01-01",
-          "end": "2025-12-07"
+          "end": "2025-12-14"
         },
-        "currentLabel": "This year (Jan 1 – Dec 7, 2026)",
-        "priorLabel": "Last year (Jan 1 – Dec 7, 2025)"
+        "currentLabel": "This year (Jan 1 – Dec 14, 2026)",
+        "priorLabel": "Last year (Jan 1 – Dec 14, 2025)"
       },
       "current": {
-        "totalInflow": 1592561265.0,
-        "totalOutflow": 1151055998.0,
-        "netCashflow": 441505267.0,
-        "bookingCount": 820,
-        "revenuePerBooking": 657063.2926829269,
-        "courtHireShare": 0.3383178480107012,
-        "fbShare": 0.0752495728947671,
-        "reviewCount": 115
+        "totalInflow": 1616803970.0,
+        "totalOutflow": 1252768718.0,
+        "netCashflow": 364035252.0,
+        "bookingCount": 857,
+        "revenuePerBooking": 653187.9813302218,
+        "courtHireShare": 0.3462275640008479,
+        "fbShare": 0.07613295259288608,
+        "reviewCount": 123
       },
       "prior": {
         "totalInflow": 0,
@@ -389,40 +407,40 @@
         {
           "id": "basketball_courts",
           "name": "Basketball Courts Income (Net)",
-          "tracked": 538791900.0,
+          "tracked": 559782100.0,
           "budget": 0,
           "pct": 1,
           "remaining": 0,
-          "excess": 538791900.0
+          "excess": 559782100.0
         },
         {
           "id": "fb_income",
           "name": "F&B Income (Net)",
-          "tracked": 119839555.0,
+          "tracked": 123092060.0,
           "budget": 0,
           "pct": 1,
           "remaining": 0,
-          "excess": 119839555.0
+          "excess": 123092060.0
         }
       ],
       "expenseRows": [
         {
           "id": "renting",
           "name": "Renting",
-          "tracked": 566100000.0,
+          "tracked": 650250000.0,
           "budget": 0,
           "pct": 1,
           "remaining": 0,
-          "excess": 566100000.0
+          "excess": 650250000.0
         },
         {
           "id": "expense_misc",
           "name": "Misc",
-          "tracked": 521492748.0,
+          "tracked": 527394635.0,
           "budget": 0,
           "pct": 1,
           "remaining": 0,
-          "excess": 521492748.0
+          "excess": 527394635.0
         },
         {
           "id": "inventory",
@@ -436,11 +454,11 @@
         {
           "id": "employees",
           "name": "Employees",
-          "tracked": 14148250.0,
+          "tracked": 25809083.0,
           "budget": 0,
           "pct": 1,
           "remaining": 0,
-          "excess": 14148250.0
+          "excess": 25809083.0
         },
         {
           "id": "electricity",
@@ -522,8 +540,8 @@
         {
           "key": "2026-12",
           "label": "Dec 26",
-          "inflow": 64638555.0,
-          "outflow": 7856000.0
+          "inflow": 88881260.0,
+          "outflow": 109568720.0
         }
       ]
     }
